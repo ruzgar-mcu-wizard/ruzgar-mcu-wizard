@@ -26,7 +26,7 @@ My workbench is usually somewhere between an ESP32, a USB-to-serial adapter, a p
 
 | Area | Technologies |
 | --- | --- |
-| **Microcontrollers** | ESP32 · ESP8266 · RP2040 |
+| **Microcontrollers** | ESP32 · ESP8266 · RP2040 · STM32 · LGT8F |
 | **Firmware** | C · C++ · Arduino · ESPHome |
 | **Programming** | Python · HTML · CSS |
 | **Hardware** | PCB design · EasyEDA · Sensors · Flash memory |
