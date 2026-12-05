@@ -5,39 +5,68 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B73,100:2563EB&height=190&section=header&text=R%C3%BCzgar&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Embedded%20Systems%20%7C%20Electronics%20%7C%20Software&descAlignY=60&descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1A,45:123B73,100:2563EB&height=220&section=header&text=R%C3%BCzgar&fontSize=62&fontColor=FFFFFF&fontAlignY=36&desc=ELECTRONICS%20%E2%80%A2%20EMBEDDED%20SYSTEMS%20%E2%80%A2%20SOFTWARE&descAlignY=59&descSize=15"
     width="100%"
-    alt="Rüzgar — Embedded Systems, Electronics and Software"
+    alt="Rüzgar — Electronics, Embedded Systems and Software"
   />
 
-  <p><strong>Making hardware and software work together.</strong></p>
-  <p>Microcontrollers, firmware, practical tools, and experiments that start with “what if?”</p>
-
   <a href="https://github.com/ruzgar-mcu-wizard">
-    <img src="https://img.shields.io/badge/GitHub-ruzgar--mcu--wizard-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=950&color=58A6FF&center=true&vCenter=true&width=760&height=38&lines=Building+things+where+hardware+meets+software;ESP32+%C2%B7+STM32+%C2%B7+LGT8F+%C2%B7+more;Firmware%2C+embedded+networking%2C+and+useful+tools;Build+it.+Flash+it.+Debug+it.+Repeat."
+      alt="Animated introduction"
+    />
   </a>
-  <a href="https://ruzgar-mcu-wizard.github.io/">
-    <img src="https://img.shields.io/badge/Website-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website" />
-  </a>
+
+  <p>
+    <a href="https://github.com/ruzgar-mcu-wizard">
+      <img src="https://img.shields.io/badge/GitHub-Explore%20my%20repos-181717?style=for-the-badge&logo=github" alt="GitHub repositories" />
+    </a>
+    <a href="https://ruzgar-mcu-wizard.github.io/">
+      <img src="https://img.shields.io/badge/Website-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website" />
+    </a>
+    <a href="https://github.com/ruzgar-mcu-wizard?tab=repositories">
+      <img src="https://img.shields.io/badge/Projects-Browse-123B73?style=for-the-badge&logo=github" alt="Browse projects" />
+    </a>
+  </p>
 </div>
 
 ---
 
-## 👋 About
+## 👋 Hey, I'm Rüzgar
 
-Hey, I'm Rüzgar. I enjoy working where electronics and software overlap: writing microcontroller firmware, building network-connected devices, designing small PCBs, and creating Windows utilities that make hardware workflows easier.
+I enjoy working at the intersection of **electronics and software**: writing microcontroller firmware, building network-connected devices, designing compact PCBs, and creating Windows utilities that make hardware development easier.
 
-I like understanding how things work under the hood — then turning that knowledge into something useful, documented, and shareable.
+I like understanding how things work under the hood — from a chip's pins and serial interfaces to the firmware, web interface, and desktop tools around it. Then I try to turn that understanding into something useful and shareable.
 
-## 🧰 My workbench
+## 🧰 My toolbox
 
-| Area | Technologies and interests |
+<p align="center">
+  <img src="https://img.shields.io/badge/ESP32-101B32?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32" />
+  <img src="https://img.shields.io/badge/ESP8266-101B32?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP8266" />
+  <img src="https://img.shields.io/badge/RP2040-101B32?style=for-the-badge&logo=raspberrypi&logoColor=C51A4A" alt="RP2040" />
+  <img src="https://img.shields.io/badge/STM32-101B32?style=for-the-badge&logo=stmicroelectronics&logoColor=FFFFFF" alt="STM32" />
+  <img src="https://img.shields.io/badge/LGT8F-101B32?style=for-the-badge&logoColor=FFFFFF" alt="LGT8F" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/C-101B32?style=flat-square&logo=c&logoColor=58A6FF" alt="C" />
+  <img src="https://img.shields.io/badge/C++-101B32?style=flat-square&logo=cplusplus&logoColor=58A6FF" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-101B32?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
+  <img src="https://img.shields.io/badge/Arduino-101B32?style=flat-square&logo=arduino&logoColor=00979D" alt="Arduino" />
+  <img src="https://img.shields.io/badge/ESPHome-101B32?style=flat-square&logo=esphome&logoColor=FFFFFF" alt="ESPHome" />
+  <img src="https://img.shields.io/badge/HTML5-101B32?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-101B32?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Windows-101B32?style=flat-square&logo=windows&logoColor=58A6FF" alt="Windows" />
+  <img src="https://img.shields.io/badge/Linux-101B32?style=flat-square&logo=linux&logoColor=FFFFFF" alt="Linux" />
+  <img src="https://img.shields.io/badge/EasyEDA-101B32?style=flat-square&logoColor=FFFFFF" alt="EasyEDA" />
+</p>
+
+| Focus | What I work with |
 | --- | --- |
 | **Microcontrollers** | ESP32 · ESP8266 · RP2040 · STM32 · LGT8F |
 | **Firmware** | C · C++ · Arduino · ESPHome |
-| **Programming** | Python · HTML · CSS |
-| **Hardware** | PCB design · EasyEDA · Sensors · Flash storage · Serial interfaces |
-| **Networking** | Wi-Fi · HTTP · Embedded web servers · Local networks |
+| **Software** | Python · HTML · CSS · Windows utilities |
+| **Hardware** | PCB design · EasyEDA · sensors · flash storage · serial interfaces |
+| **Networking** | Wi-Fi · HTTP servers · embedded web interfaces · local networks |
 | **Platforms** | Windows · Linux · Home Assistant |
 
 ## 🚀 Featured projects
@@ -46,25 +75,25 @@ I like understanding how things work under the hood — then turning that knowle
   <tr>
     <td width="50%" valign="top">
       <h3>🔌 <a href="https://github.com/ruzgar-mcu-wizard/esp32-webamp-server">ESP32 Webamp Server</a></h3>
-      <p>Turns an ESP32 into a tiny web server for a browser-based music player, with FFat storage, Wi-Fi setup, and browser-based file management.</p>
+      <p>Host a browser-based music player directly from an ESP32. Includes FFat-based website hosting, Wi-Fi configuration, browser uploads, and filesystem management.</p>
       <p><sub>ESP32 · Arduino · C++ · HTTP · FFat</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>🛠️ <a href="https://github.com/ruzgar-mcu-wizard/esp32-toolbox">ESP32 Toolbox</a></h3>
-      <p>A collection of Windows GUI and console utilities for flashing ESP32 firmware and working with Espressif tools such as esptool, espefuse, and espsecure.</p>
-      <p><sub>Python · Windows · ESP-IDF tools</sub></p>
+      <p>A Windows toolkit with GUI and console applications for flashing ESP32 firmware and using Espressif utilities such as esptool, espefuse, and espsecure.</p>
+      <p><sub>Python · Windows · Espressif tools</sub></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🧩 <a href="https://github.com/ruzgar-mcu-wizard/pinguino-ide">Pinguino IDE 13 — Windows Port</a></h3>
       <p>An unofficial Windows port of the discontinued Pinguino IDE, bringing a legacy PIC microcontroller development environment to modern Windows systems.</p>
-      <p><sub>Windows · Legacy embedded development</sub></p>
+      <p><sub>Windows · PIC · Legacy development</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>📶 <a href="https://github.com/ruzgar-mcu-wizard/rtl8812cu-drivers-for-windows">RTL8812CU Windows Driver</a></h3>
       <p>A Windows driver package and installer for RTL8812CU USB Wi-Fi adapters, with hardware-ID guidance and manual installation documentation.</p>
-      <p><sub>Windows · USB · Driver installation</sub></p>
+      <p><sub>Windows · USB · Wi-Fi drivers</sub></p>
     </td>
   </tr>
   <tr>
@@ -74,29 +103,60 @@ I like understanding how things work under the hood — then turning that knowle
       <p><sub>PCB design · EasyEDA · SMD</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h3>💻 More Windows tools</h3>
-      <p><a href="https://github.com/ruzgar-mcu-wizard/CP210x-Windows-Drivers"><strong>CP210x Driver Installer</strong></a> and <a href="https://github.com/ruzgar-mcu-wizard/WCH-CH34x-CH91xx-Windows-Drivers"><strong>WCH CH34x / CH91xx Driver Installer</strong></a> — lightweight PnPUtil-based helpers for USB-to-serial driver packages.</p>
+      <h3>🖥️ <a href="https://ruzgar-mcu-wizard.github.io/">Personal website</a></h3>
+      <p>A separate home for project pages, experiments, and things I want to put on the web.</p>
+      <p><sub>HTML · CSS · GitHub Pages</sub></p>
     </td>
   </tr>
 </table>
 
-## 🧪 What I enjoy exploring
+## 🧩 More tools & repositories
 
-- Giving small microcontrollers useful jobs — especially with firmware and embedded networking.
-- Building browser interfaces and local services for devices.
-- Debugging USB, serial, storage, and driver-related problems.
+<details>
+  <summary><strong>USB-to-serial driver helpers</strong></summary>
+
+  - **[CP210x Windows Drivers](https://github.com/ruzgar-mcu-wizard/CP210x-Windows-Drivers)** — a PnPUtil-based installer for the Silicon Labs CP210x USB-to-UART driver package.
+  - **[WCH CH34x / CH91xx Windows Drivers](https://github.com/ruzgar-mcu-wizard/WCH-CH34x-CH91xx-Windows-Drivers)** — a command-line installation helper for WCH USB-to-serial drivers.
+</details>
+
+<details>
+  <summary><strong>More about my projects</strong></summary>
+
+  You'll find source code, hardware design files, release archives, installation notes, and project-specific documentation in the repositories. Check each project's README for its requirements, limitations, and attribution details.
+</details>
+
+## 🧪 Things I like exploring
+
+- Making microcontrollers do useful — and occasionally ridiculous — things.
+- Building embedded web servers and Wi-Fi-connected devices.
+- Understanding USB, serial communication, storage, and driver behaviour.
 - Designing compact PCBs and experimenting with surface-mount components.
-- Making practical Windows tools for electronics development.
+- Creating practical desktop tools for electronics development.
 
-## 🌐 Elsewhere
+## 🌐 Find me around the web
 
-- **[Personal website](https://ruzgar-mcu-wizard.github.io/)** — more projects and experiments.
-- **[All repositories](https://github.com/ruzgar-mcu-wizard?tab=repositories)** — source code, hardware files, tools, and documentation.
+<p align="center">
+  <a href="https://github.com/ruzgar-mcu-wizard">
+    <img src="https://img.shields.io/badge/GitHub-ruzgar--mcu--wizard-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://ruzgar-mcu-wizard.github.io/">
+    <img src="https://img.shields.io/badge/Website-ruzgar--mcu--wizard.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://github.com/ruzgar-mcu-wizard?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-123B73?style=for-the-badge&logo=github" alt="Repositories" />
+  </a>
+</p>
 
 <div align="center">
 
 ### Build it. Flash it. Debug it. Repeat. ⚡
 
 <sub>Powered by curiosity, serial logs, and the occasional questionable wiring decision.</sub>
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,55:123B73,100:080D1A&height=120&section=footer"
+  width="100%"
+  alt=""
+/>
 
 </div>
