@@ -152,7 +152,7 @@ The icons below are clickable links to the official projects, documentation, or 
   <a href="https://www.python.org/" title="Python"><img src="./img/python.svg" alt="Python" height="42" /></a>
   <a href="https://www.arduino.cc/" title="Arduino"><img src="./img/arduino.svg" alt="Arduino" height="42" /></a>
   <a href="https://esphome.io/" title="ESPHome documentation"><img src="./img/esphome.svg" alt="ESPHome" height="42" /></a>
-  <a href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/" title="ESP-IDF documentation"><img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP-IDF" height="18" /></a>
+  <a href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/" title="ESP-IDF documentation"><img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP-IDF" height="24" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML documentation"><img src="./img/html5.svg" alt="HTML5" height="42" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS documentation"><img src="./img/css3.svg" alt="CSS3" height="42" /></a>
   <a href="https://easyeda.com/" title="EasyEDA"><img src="./img/easyeda.svg" alt="EasyEDA" height="42" /></a>
