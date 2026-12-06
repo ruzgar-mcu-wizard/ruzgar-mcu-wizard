@@ -141,7 +141,7 @@ The icons below are clickable links to the official projects, documentation, or 
   <a href="https://www.raspberrypi.com/products/rp2040/" title="RP2040 — Raspberry Pi"><img src="./img/rp2040.svg" alt="RP2040" height="54" /></a>
   <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" title="STM32 — STMicroelectronics"><img src="./img/stm32.svg" alt="STM32" height="54" /></a>
   <a href="https://www.prodesign.com.cn/wp-content/uploads/2023/03/LGT8FX8P_databook_v1.0.4.pdf" title="LGT8F — LogicGreen datasheet"><img src="./img/lgt8f.svg" alt="LGT8F" height="54" /></a>
-  <a href="https://www.raspberrypi.com/" title="Raspberry Pi"><img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" height="28" /></a>
+  <a href="https://www.raspberrypi.com/" title="Raspberry Pi"><img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" height="54" /></a>
 </p>
 
 ### Languages, frameworks & tools
