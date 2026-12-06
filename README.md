@@ -5,19 +5,17 @@
 
 <div align="center">
   <img
-    src="https://camo.githubusercontent.com/5081644e60a0427ae39b1471d4657e234a2c4c4b1fa248496fe0c8497880d4bd/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d303a3038304431412c34353a3132334237332c3130303a323536334542266865696768743d3232302673656374696f6e3d68656164657226746578743d522543332542437a67617226666f6e7453697a653d363226666f6e74436f6c6f723d46464646464626666f6e74416c69676e593d333626646573633d454c454354524f4e494353253230254532253830254132253230454d42454444454425323053595354454d53253230254532253830254132253230534f4654574152452664657363416c69676e593d3539266465736353697a653d3135"
+    src="./img/ruzgar.svg"
     width="100%"
     alt="Rüzgar — Electronics, Embedded Systems and Software"
-  />
-
-  <a href="https://github.com/ruzgar-mcu-wizard">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=950&color=58A6FF&center=true&vCenter=true&width=760&height=38&lines=Building+things+where+hardware+meets+software;ESP32+%C2%B7+STM32+%C2%B7+LGT8F+%C2%B7+more;Firmware%2C+embedded+networking%2C+and+useful+tools;Build+it.+Flash+it.+Debug+it.+Repeat."
-      alt="Animated introduction"
-    />
-  </a>
+/>
 
   <p>
+    <strong>Building things where hardware meets software</strong><br/>
+    Firmware, embedded networking, and useful tools.
+  </p>
+
+<p>
     <a href="https://github.com/ruzgar-mcu-wizard" title="Explore my GitHub repositories">
       <img src="./img/explore_repos.svg" alt="Explore repositories" height="56" />
     </a>
@@ -186,12 +184,6 @@ I like understanding how things work under the hood — from a chip's pins and s
 ### Build it. Flash it. Debug it. Repeat. ⚡
 
 <sub>Powered by curiosity, serial logs, and the occasional questionable wiring decision.</sub>
-
-<img
-  src="https://camo.githubusercontent.com/3355ed5481f468fda651f9e2f120915cf506ddc34252e8b6384b6ec71232d03a/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d303a3235363345422c35353a3132334237332c3130303a303830443141266865696768743d3132302673656374696f6e3d666f6f746572"
-  width="100%"
-  alt=""
-/>
 
 <img src="./img/end.svg" width="100%" alt="" />
 
