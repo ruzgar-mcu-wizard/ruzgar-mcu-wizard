@@ -46,51 +46,51 @@ I like understanding how things work under the hood — from a chip's pins and s
 
 <p align="center">
   <a href="https://www.espressif.com/en/products/socs/esp32" title="ESP32 — Espressif">
-    <img src="./images/esp32.svg" alt="ESP32" height="54" />
+    <img src="./img/esp32.svg" alt="ESP32" height="54" />
   </a>
   <a href="https://www.espressif.com/en/products/socs/esp8266" title="ESP8266 — Espressif">
-    <img src="./images/esp8266.svg" alt="ESP8266" height="54" />
+    <img src="./img/esp8266.svg" alt="ESP8266" height="54" />
   </a>
   <a href="https://www.raspberrypi.com/products/rp2040/" title="RP2040 — Raspberry Pi">
-    <img src="./images/rp2040.svg" alt="RP2040" height="54" />
+    <img src="./img/rp2040.svg" alt="RP2040" height="54" />
   </a>
   <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" title="STM32 — STMicroelectronics">
-    <img src="./images/stm32.svg" alt="STM32" height="54" />
+    <img src="./img/stm32.svg" alt="STM32" height="54" />
   </a>
   <a href="https://www.prodesign.com.cn/wp-content/uploads/2023/03/LGT8FX8P_databook_v1.0.4.pdf" title="LGT8F — LogicGreen datasheet">
-    <img src="./images/lgt8f.svg" alt="LGT8F" height="54" />
+    <img src="./img/lgt8f.svg" alt="LGT8F" height="54" />
   </a>
 </p>
 <p align="center">
   <a href="https://en.cppreference.com/w/c/language.html" title="C language reference">
-    <img src="./images/c.svg" alt="C" height="42" />
+    <img src="./img/c.svg" alt="C" height="42" />
   </a>
   <a href="https://en.cppreference.com/w/cpp.html" title="C++ reference">
-    <img src="./images/cpp.svg" alt="C++" height="42" />
+    <img src="./img/cpp.svg" alt="C++" height="42" />
   </a>
   <a href="https://www.python.org/" title="Python">
-    <img src="./images/python.svg" alt="Python" height="42" />
+    <img src="./img/python.svg" alt="Python" height="42" />
   </a>
   <a href="https://www.arduino.cc/" title="Arduino">
-    <img src="./images/arduino.svg" alt="Arduino" height="42" />
+    <img src="./img/arduino.svg" alt="Arduino" height="42" />
   </a>
   <a href="https://esphome.io/" title="ESPHome documentation">
-    <img src="./images/esphome.svg" alt="ESPHome" height="42" />
+    <img src="./img/esphome.svg" alt="ESPHome" height="42" />
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML documentation">
-    <img src="./images/html5.svg" alt="HTML5" height="42" />
+    <img src="./img/html5.svg" alt="HTML5" height="42" />
   </a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS documentation">
-    <img src="./images/css3.svg" alt="CSS3" height="42" />
+    <img src="./img/css3.svg" alt="CSS3" height="42" />
   </a>
   <a href="https://learn.microsoft.com/en-us/windows/" title="Windows documentation">
-    <img src="./images/windows.svg" alt="Windows" height="42" />
+    <img src="./img/windows.svg" alt="Windows" height="42" />
   </a>
   <a href="https://www.kernel.org/" title="Linux kernel">
-    <img src="./images/linux.svg" alt="Linux" height="42" />
+    <img src="./img/linux.svg" alt="Linux" height="42" />
   </a>
   <a href="https://easyeda.com/" title="EasyEDA">
-    <img src="./images/easyeda.svg" alt="EasyEDA" height="42" />
+    <img src="./img/easyeda.svg" alt="EasyEDA" height="42" />
   </a>
 </p>
 
