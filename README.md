@@ -32,10 +32,6 @@
 
 ## 👋 Hey, I'm Rüzgar
 
-<p align="center">
-  <img src="./img/ruzgar.svg" alt="Rüzgar" height="86" />
-</p>
-
 I enjoy working at the intersection of **electronics and software**: writing microcontroller firmware, building network-connected devices, designing compact PCBs, and creating Windows utilities that make hardware development easier.
 
 I like understanding how things work under the hood — from a chip's pins and serial interfaces to the firmware, web interface, and desktop tools around it. Then I try to turn that understanding into something useful and shareable.
