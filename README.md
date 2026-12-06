@@ -163,7 +163,7 @@ The icons below are clickable links to the official projects, documentation, or 
 <p align="center">
   <a href="https://learn.microsoft.com/en-us/windows/" title="Windows documentation"><img src="./img/windows.svg" alt="Windows" height="42" /></a>
   <a href="https://www.kernel.org/" title="Linux kernel"><img src="./img/linux.svg" alt="Linux" height="42" /></a>
-  <a href="https://www.home-assistant.io/" title="Home Assistant"><img src="https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant" height="54" /></a>
+  <a href="https://www.home-assistant.io/" title="Home Assistant"><img src="https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant" height="20" /></a>
 </p>
 
 | Area | Technologies & topics |
