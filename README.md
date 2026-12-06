@@ -19,10 +19,10 @@
   </p>
 
   <p>
-    <a href="https://github.com/ruzgar-mcu-wizard#-featured-projects">Projects</a> &nbsp;•&nbsp;
-    <a href="#toolbox">Toolbox</a> &nbsp;•&nbsp;
-    <a href="#more-projects">More projects</a> &nbsp;•&nbsp;
-    <a href="#contact-and-links">Find me</a>
+    <a href="#-featured-projects">Projects</a> &nbsp;•&nbsp;
+    <a href="#-toolbox">Toolbox</a> &nbsp;•&nbsp;
+    <a href="#-more-projects">More projects</a> &nbsp;•&nbsp;
+    <a href="#-contact--links">Find me</a>
   </p>
 </div>
 
