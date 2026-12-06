@@ -18,14 +18,14 @@
   </a>
 
   <p>
-    <a href="https://github.com/ruzgar-mcu-wizard">
-      <img src="https://img.shields.io/badge/GitHub-Explore%20my%20repos-181717?style=for-the-badge&logo=github" alt="GitHub repositories" />
+    <a href="https://github.com/ruzgar-mcu-wizard" title="Explore my GitHub repositories">
+      <img src="./images/explore_repos.svg" alt="Explore repositories" height="56" />
     </a>
-    <a href="https://ruzgar-mcu-wizard.github.io/">
-      <img src="https://img.shields.io/badge/Website-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal website" />
+    <a href="https://ruzgar-mcu-wizard.github.io/" title="Visit my website">
+      <img src="./images/visit_website.svg" alt="Visit website" height="56" />
     </a>
-    <a href="https://github.com/ruzgar-mcu-wizard?tab=repositories">
-      <img src="https://img.shields.io/badge/Projects-Browse-123B73?style=for-the-badge&logo=github" alt="Browse projects" />
+    <a href="https://github.com/ruzgar-mcu-wizard?tab=repositories" title="Browse all projects">
+      <img src="./images/browse_projects.svg" alt="Browse projects" height="56" />
     </a>
   </p>
 </div>
@@ -34,6 +34,10 @@
 
 ## 👋 Hey, I'm Rüzgar
 
+<p align="center">
+  <img src="./images/ruzgar.svg" alt="Rüzgar" height="86" />
+</p>
+
 I enjoy working at the intersection of **electronics and software**: writing microcontroller firmware, building network-connected devices, designing compact PCBs, and creating Windows utilities that make hardware development easier.
 
 I like understanding how things work under the hood — from a chip's pins and serial interfaces to the firmware, web interface, and desktop tools around it. Then I try to turn that understanding into something useful and shareable.
@@ -41,23 +45,53 @@ I like understanding how things work under the hood — from a chip's pins and s
 ## 🧰 My toolbox
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ESP32-101B32?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP32" />
-  <img src="https://img.shields.io/badge/ESP8266-101B32?style=for-the-badge&logo=espressif&logoColor=E7352C" alt="ESP8266" />
-  <img src="https://img.shields.io/badge/RP2040-101B32?style=for-the-badge&logo=raspberrypi&logoColor=C51A4A" alt="RP2040" />
-  <img src="https://img.shields.io/badge/STM32-101B32?style=for-the-badge&logo=stmicroelectronics&logoColor=FFFFFF" alt="STM32" />
-  <img src="https://img.shields.io/badge/LGT8F-101B32?style=for-the-badge&logoColor=FFFFFF" alt="LGT8F" />
+  <a href="https://www.espressif.com/en/products/socs/esp32" title="ESP32 — Espressif">
+    <img src="./images/esp32.svg" alt="ESP32" height="54" />
+  </a>
+  <a href="https://www.espressif.com/en/products/socs/esp8266" title="ESP8266 — Espressif">
+    <img src="./images/esp8266.svg" alt="ESP8266" height="54" />
+  </a>
+  <a href="https://www.raspberrypi.com/products/rp2040/" title="RP2040 — Raspberry Pi">
+    <img src="./images/rp2040.svg" alt="RP2040" height="54" />
+  </a>
+  <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" title="STM32 — STMicroelectronics">
+    <img src="./images/stm32.svg" alt="STM32" height="54" />
+  </a>
+  <a href="https://www.prodesign.com.cn/wp-content/uploads/2023/03/LGT8FX8P_databook_v1.0.4.pdf" title="LGT8F — LogicGreen datasheet">
+    <img src="./images/lgt8f.svg" alt="LGT8F" height="54" />
+  </a>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/C-101B32?style=flat-square&logo=c&logoColor=58A6FF" alt="C" />
-  <img src="https://img.shields.io/badge/C++-101B32?style=flat-square&logo=cplusplus&logoColor=58A6FF" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-101B32?style=flat-square&logo=python&logoColor=FFD43B" alt="Python" />
-  <img src="https://img.shields.io/badge/Arduino-101B32?style=flat-square&logo=arduino&logoColor=00979D" alt="Arduino" />
-  <img src="https://img.shields.io/badge/ESPHome-101B32?style=flat-square&logo=esphome&logoColor=FFFFFF" alt="ESPHome" />
-  <img src="https://img.shields.io/badge/HTML5-101B32?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-101B32?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Windows-101B32?style=flat-square&logo=windows&logoColor=58A6FF" alt="Windows" />
-  <img src="https://img.shields.io/badge/Linux-101B32?style=flat-square&logo=linux&logoColor=FFFFFF" alt="Linux" />
-  <img src="https://img.shields.io/badge/EasyEDA-101B32?style=flat-square&logoColor=FFFFFF" alt="EasyEDA" />
+  <a href="https://en.cppreference.com/w/c/language.html" title="C language reference">
+    <img src="./images/c.svg" alt="C" height="42" />
+  </a>
+  <a href="https://en.cppreference.com/w/cpp.html" title="C++ reference">
+    <img src="./images/cpp.svg" alt="C++" height="42" />
+  </a>
+  <a href="https://www.python.org/" title="Python">
+    <img src="./images/python.svg" alt="Python" height="42" />
+  </a>
+  <a href="https://www.arduino.cc/" title="Arduino">
+    <img src="./images/arduino.svg" alt="Arduino" height="42" />
+  </a>
+  <a href="https://esphome.io/" title="ESPHome documentation">
+    <img src="./images/esphome.svg" alt="ESPHome" height="42" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML documentation">
+    <img src="./images/html5.svg" alt="HTML5" height="42" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS documentation">
+    <img src="./images/css3.svg" alt="CSS3" height="42" />
+  </a>
+  <a href="https://learn.microsoft.com/en-us/windows/" title="Windows documentation">
+    <img src="./images/windows.svg" alt="Windows" height="42" />
+  </a>
+  <a href="https://www.kernel.org/" title="Linux kernel">
+    <img src="./images/linux.svg" alt="Linux" height="42" />
+  </a>
+  <a href="https://easyeda.com/" title="EasyEDA">
+    <img src="./images/easyeda.svg" alt="EasyEDA" height="42" />
+  </a>
 </p>
 
 | Focus | What I work with |
@@ -136,14 +170,14 @@ I like understanding how things work under the hood — from a chip's pins and s
 ## 🌐 Find me around the web
 
 <p align="center">
-  <a href="https://github.com/ruzgar-mcu-wizard">
-    <img src="https://img.shields.io/badge/GitHub-ruzgar--mcu--wizard-181717?style=for-the-badge&logo=github" alt="GitHub" />
+  <a href="https://github.com/ruzgar-mcu-wizard" title="GitHub profile">
+    <img src="./images/github_end.svg" alt="GitHub" height="56" />
   </a>
-  <a href="https://ruzgar-mcu-wizard.github.io/">
-    <img src="https://img.shields.io/badge/Website-ruzgar--mcu--wizard.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
+  <a href="https://ruzgar-mcu-wizard.github.io/" title="Personal website">
+    <img src="./images/website_end.svg" alt="Website" height="56" />
   </a>
-  <a href="https://github.com/ruzgar-mcu-wizard?tab=repositories">
-    <img src="https://img.shields.io/badge/Repositories-Explore-123B73?style=for-the-badge&logo=github" alt="Repositories" />
+  <a href="https://github.com/ruzgar-mcu-wizard?tab=repositories" title="All repositories">
+    <img src="./images/repos_end.svg" alt="Repositories" height="56" />
   </a>
 </p>
 
@@ -158,5 +192,7 @@ I like understanding how things work under the hood — from a chip's pins and s
   width="100%"
   alt=""
 />
+
+<img src="./images/end.svg" width="100%" alt="" />
 
 </div>
