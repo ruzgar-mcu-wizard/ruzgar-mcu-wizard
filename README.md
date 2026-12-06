@@ -19,13 +19,13 @@
 
   <p>
     <a href="https://github.com/ruzgar-mcu-wizard" title="Explore my GitHub repositories">
-      <img src="./images/explore_repos.svg" alt="Explore repositories" height="56" />
+      <img src="./img/explore_repos.svg" alt="Explore repositories" height="56" />
     </a>
     <a href="https://ruzgar-mcu-wizard.github.io/" title="Visit my website">
-      <img src="./images/visit_website.svg" alt="Visit website" height="56" />
+      <img src="./img/visit_website.svg" alt="Visit website" height="56" />
     </a>
     <a href="https://github.com/ruzgar-mcu-wizard?tab=repositories" title="Browse all projects">
-      <img src="./images/browse_projects.svg" alt="Browse projects" height="56" />
+      <img src="./img/browse_projects.svg" alt="Browse projects" height="56" />
     </a>
   </p>
 </div>
@@ -35,7 +35,7 @@
 ## 👋 Hey, I'm Rüzgar
 
 <p align="center">
-  <img src="./images/ruzgar.svg" alt="Rüzgar" height="86" />
+  <img src="./img/ruzgar.svg" alt="Rüzgar" height="86" />
 </p>
 
 I enjoy working at the intersection of **electronics and software**: writing microcontroller firmware, building network-connected devices, designing compact PCBs, and creating Windows utilities that make hardware development easier.
@@ -171,13 +171,13 @@ I like understanding how things work under the hood — from a chip's pins and s
 
 <p align="center">
   <a href="https://github.com/ruzgar-mcu-wizard" title="GitHub profile">
-    <img src="./images/github_end.svg" alt="GitHub" height="56" />
+    <img src="./img/github_end.svg" alt="GitHub" height="56" />
   </a>
   <a href="https://ruzgar-mcu-wizard.github.io/" title="Personal website">
-    <img src="./images/website_end.svg" alt="Website" height="56" />
+    <img src="./img/website_end.svg" alt="Website" height="56" />
   </a>
   <a href="https://github.com/ruzgar-mcu-wizard?tab=repositories" title="All repositories">
-    <img src="./images/repos_end.svg" alt="Repositories" height="56" />
+    <img src="./img/repos_end.svg" alt="Repositories" height="56" />
   </a>
 </p>
 
@@ -193,6 +193,6 @@ I like understanding how things work under the hood — from a chip's pins and s
   alt=""
 />
 
-<img src="./images/end.svg" width="100%" alt="" />
+<img src="./img/end.svg" width="100%" alt="" />
 
 </div>
