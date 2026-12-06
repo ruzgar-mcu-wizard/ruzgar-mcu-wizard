@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://camo.githubusercontent.com/5081644e60a0427ae39b1471d4657e234a2c4c4b1fa248496fe0c8497880d4bd/68747470733a2f2f63617073756c652d72656e6465722e76657263656c2e6170702f6170693f747970653d776176696e6726636f6c6f723d303a3038304431412c34353a3132334237332c3130303a323536334542266865696768743d3232302673656374696f6e3d68656164657226746578743d522543332542437a67617226666f6e7453697a653d363226666f6e74436f6c6f723d46464646464626666f6e74416c69676e593d333626646573633d454c454354524f4e494353253230254532253830254132253230454d42454444454425323053595354454d53253230254532253830254132253230534f4654574152452664657363416c69676e593d3539266465736353697a653d3135" width="100%" alt="Rüzgar — Electronics, Embedded Systems, Software" />
+  <img src="./img/ruzgar.svg" width="100%" alt="Rüzgar — Electronics, Embedded Systems, Software" />
 
   <p>
     <strong>Building things where hardware meets software.</strong><br />
@@ -14,8 +14,8 @@
 
   <p>
     <img src="https://img.shields.io/github/followers/ruzgar-mcu-wizard?style=flat-square&logo=github&label=followers&color=2563EB&labelColor=080D1A" alt="GitHub followers" />
-    <img src="https://img.shields.io/badge/focus-embedded%20%26%20electronics-2563EB?style=flat-square&labelColor=080D1A" alt="Focus: embedded systems and electronics" />
-    <img src="https://img.shields.io/badge/mindset-build%20%7C%20test%20%7C%20iterate-123B73?style=flat-square&labelColor=080D1A" alt="Build, test, iterate" />
+    <img src="https://github.com/ruzgar-mcu-wizard/ruzgar-mcu-wizard/blob/main/img/focus.svg" alt="Focus: embedded systems and electronics" />
+    <img src="https://github.com/ruzgar-mcu-wizard/ruzgar-mcu-wizard/blob/main/img/mindset.svg" alt="Build, test, iterate" />
   </p>
 
   <p>
@@ -141,7 +141,7 @@ The icons below are clickable links to the official projects, documentation, or 
   <a href="https://www.raspberrypi.com/products/rp2040/" title="RP2040 — Raspberry Pi"><img src="./img/rp2040.svg" alt="RP2040" height="54" /></a>
   <a href="https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus.html" title="STM32 — STMicroelectronics"><img src="./img/stm32.svg" alt="STM32" height="54" /></a>
   <a href="https://www.prodesign.com.cn/wp-content/uploads/2023/03/LGT8FX8P_databook_v1.0.4.pdf" title="LGT8F — LogicGreen datasheet"><img src="./img/lgt8f.svg" alt="LGT8F" height="54" /></a>
-  <a href="https://www.raspberrypi.com/" title="Raspberry Pi"><img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" height="54" /></a>
+  <a href="https://www.raspberrypi.com/" title="Raspberry Pi"><img src="./img/raspberry_pi.svg" alt="Raspberry Pi" height="54" /></a>
 </p>
 
 ### Languages, frameworks & tools
@@ -152,7 +152,7 @@ The icons below are clickable links to the official projects, documentation, or 
   <a href="https://www.python.org/" title="Python"><img src="./img/python.svg" alt="Python" height="42" /></a>
   <a href="https://www.arduino.cc/" title="Arduino"><img src="./img/arduino.svg" alt="Arduino" height="42" /></a>
   <a href="https://esphome.io/" title="ESPHome documentation"><img src="./img/esphome.svg" alt="ESPHome" height="42" /></a>
-  <a href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/" title="ESP-IDF documentation"><img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP-IDF" height="20" /></a>
+  <a href="https://docs.espressif.com/projects/esp-idf/en/stable/esp32/" title="ESP-IDF documentation"><img src="./img/esp_idf.svg" alt="ESP-IDF" height="20" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML documentation"><img src="./img/html5.svg" alt="HTML5" height="42" /></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS documentation"><img src="./img/css3.svg" alt="CSS3" height="42" /></a>
   <a href="https://easyeda.com/" title="EasyEDA"><img src="./img/easyeda.svg" alt="EasyEDA" height="42" /></a>
@@ -163,7 +163,7 @@ The icons below are clickable links to the official projects, documentation, or 
 <p align="center">
   <a href="https://learn.microsoft.com/en-us/windows/" title="Windows documentation"><img src="./img/windows.svg" alt="Windows" height="42" /></a>
   <a href="https://www.kernel.org/" title="Linux kernel"><img src="./img/linux.svg" alt="Linux" height="42" /></a>
-  <a href="https://www.home-assistant.io/" title="Home Assistant"><img src="https://img.shields.io/badge/Home%20Assistant-18BCF2?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Home Assistant" height="20" /></a>
+  <a href="https://www.home-assistant.io/" title="Home Assistant"><img src="./img/home_assistant.svg" alt="Home Assistant" height="20" /></a>
 </p>
 
 | Area | Technologies & topics |
